@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eleni Yisfalem - Frontend Developer & CS Student</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <div class="nav-brand">Eleni</div>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+        >
+          <span class="sun-icon">☀️</span>
+          <span class="moon-icon">🌙</span>
+        </button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Eleni Yisfalem</span>
+          </h1>
+          <p class="hero-tagline">Frontend Developer & CS Student</p>
+          <p class="hero-description">
+            Passionate about creating beautiful, functional web experiences and
+            solving problems through code.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="profile-placeholder">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="90" fill="url(#gradient1)" />
+              <circle cx="100" cy="80" r="30" fill="white" opacity="0.8" />
+              <path
+                d="M 60 140 Q 100 120 140 140 L 140 200 L 60 200 Z"
+                fill="white"
+                opacity="0.8"
+              />
+              <defs>
+                <linearGradient
+                  id="gradient1"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop
+                    offset="0%"
+                    style="stop-color: #667eea; stop-opacity: 1"
+                  />
+                  <stop
+                    offset="100%"
+                    style="stop-color: #764ba2; stop-opacity: 1"
+                  />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <p class="about-text">
+            I'm a Computer Science student at
+            <strong>Hawassa University</strong>, passionate about frontend
+            development and creating engaging user experiences. My journey in
+            web development started with a curiosity about how websites work,
+            and has evolved into a deep commitment to learning modern
+            technologies.
+          </p>
+          <p class="about-text">
+            I combine <strong>problem-solving skills</strong> from my CS
+            background with <strong>creativity</strong> to build responsive,
+            accessible, and visually appealing websites. I'm constantly learning
+            and improving my craft, exploring new frameworks and best practices
+            in web development.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <h3>🎯 Problem Solver</h3>
+              <p>Strong analytical thinking and debugging skills</p>
+            </div>
+            <div class="highlight-card">
+              <h3>🎨 Creative</h3>
+              <p>Eye for design and user experience</p>
+            </div>
+            <div class="highlight-card">
+              <h3>📚 Lifelong Learner</h3>
+              <p>Always exploring new technologies</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <rect
+                  width="60"
+                  height="60"
+                  rx="12"
+                  fill="url(#skillGradient)"
+                />
+                <text
+                  x="30"
+                  y="40"
+                  font-size="24"
+                  text-anchor="middle"
+                  fill="white"
+                  font-weight="bold"
+                >
+                  C++
+                </text>
+              </svg>
+            </div>
+            <h3 class="skill-name">C++</h3>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 75%"></div>
+            </div>
+            <p class="skill-level">Intermediate</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <rect
+                  width="60"
+                  height="60"
+                  rx="12"
+                  fill="url(#skillGradient)"
+                />
+                <text
+                  x="30"
+                  y="38"
+                  font-size="20"
+                  text-anchor="middle"
+                  fill="white"
+                  font-weight="bold"
+                >
+                  HTML
+                </text>
+              </svg>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 85%"></div>
+            </div>
+            <p class="skill-level">Advanced</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <rect
+                  width="60"
+                  height="60"
+                  rx="12"
+                  fill="url(#skillGradient)"
+                />
+                <text
+                  x="30"
+                  y="38"
+                  font-size="20"
+                  text-anchor="middle"
+                  fill="white"
+                  font-weight="bold"
+                >
+                  CSS
+                </text>
+              </svg>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 80%"></div>
+            </div>
+            <p class="skill-level">Advanced</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <rect
+                  width="60"
+                  height="60"
+                  rx="12"
+                  fill="url(#skillGradient)"
+                />
+                <text
+                  x="30"
+                  y="40"
+                  font-size="22"
+                  text-anchor="middle"
+                  fill="white"
+                  font-weight="bold"
+                >
+                  JS
+                </text>
+              </svg>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 70%"></div>
+            </div>
+            <p class="skill-level">Intermediate</p>
+          </div>
+        </div>
+        <svg width="0" height="0">
+          <defs>
+            <linearGradient
+              id="skillGradient"
+              x1="0%"
+              y1="0%"
+              x2="100%"
+              y2="100%"
+            >
+              <stop offset="0%" style="stop-color: #667eea; stop-opacity: 1" />
+              <stop
+                offset="100%"
+                style="stop-color: #764ba2; stop-opacity: 1"
+              />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image coming-soon-bg"></div>
+            <div class="project-content">
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-description">
+                A modern, responsive personal portfolio showcasing my skills and
+                projects. Built with HTML, CSS, and JavaScript.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-buttons">
+                <button class="btn btn-small btn-disabled" disabled>
+                  View Demo
+                </button>
+                <button class="btn btn-small btn-disabled" disabled>
+                  View Code
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image coming-soon-bg"></div>
+            <div class="project-content">
+              <h3 class="project-title">Coming Soon</h3>
+              <p class="project-description">
+                Exciting projects are in development! Check back soon to see
+                what I'm working on.
+              </p>
+              <div class="project-tags">
+                <span class="tag">In Progress</span>
+              </div>
+              <div class="project-buttons">
+                <button class="btn btn-small btn-disabled" disabled>
+                  View Demo
+                </button>
+                <button class="btn btn-small btn-disabled" disabled>
+                  View Code
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image coming-soon-bg"></div>
+            <div class="project-content">
+              <h3 class="project-title">Coming Soon</h3>
+              <p class="project-description">
+                More amazing projects on the way! Stay tuned for updates on my
+                latest work.
+              </p>
+              <div class="project-tags">
+                <span class="tag">In Progress</span>
+              </div>
+              <div class="project-buttons">
+                <button class="btn btn-small btn-disabled" disabled>
+                  View Demo
+                </button>
+                <button class="btn btn-small btn-disabled" disabled>
+                  View Code
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section-padding">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-timeline">
+          <div class="education-card">
+            <div class="education-icon">🎓</div>
+            <div class="education-content">
+              <h3 class="education-degree">
+                Bachelor of Science in Computer Science
+              </h3>
+              <p class="education-school">Hawassa University</p>
+              <p class="education-year">Present</p>
+              <p class="education-description">
+                Pursuing a degree in Computer Science with focus on software
+                development, algorithms, and web technologies. Developing strong
+                foundations in programming, data structures, and
+                problem-solving.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Let's Connect!</h3>
+            <p>
+              I'm always open to discussing new projects, creative ideas, or
+              opportunities to be part of your vision.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-icon">📧</span>
+                <a href="mailto:eleniyisfalem@gmail.com"
+                  >eleniyisfalem@gmail.com</a
+                >
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">🎓</span>
+                <span>Hawassa University</span>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+              <span class="error-message" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+              <span class="error-message" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+              <span class="error-message" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div class="success-message" id="successMessage">
+              ✓ Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Eleni Yisfalem. All rights reserved.</p>
+        <p>Made with 💜 and code</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
